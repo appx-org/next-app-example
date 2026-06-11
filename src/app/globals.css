@@ -1,0 +1,91 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #0f1115;
+  color: #e6e8ec;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid #2a2f3a;
+  flex-shrink: 0;
+}
+
+.app-title {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.app-settings-btn {
+  background: transparent;
+  border: 1px solid #2a2f3a;
+  color: #e6e8ec;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.app-settings-btn:hover {
+  border-color: #38bdf8;
+  color: #38bdf8;
+}
+
+.app-main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+/* AgentChat is a two-pane flex layout; let it fill the main area. */
+.app-main > * {
+  flex: 1;
+  min-height: 0;
+}
+
+.app-settings {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  max-width: 880px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.app-loading,
+.app-error {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #8a93a3;
+}
+
+.app-error {
+  color: #f87171;
+  text-align: center;
+  padding: 24px;
+}
